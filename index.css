@@ -1,0 +1,27 @@
+h1{
+ color: green;
+}
+#suji-section{
+    background-color:blue ;
+    background-repeat: no-repeat;
+    height: 300vh;
+    
+}
+.text-center{
+    text-align: center;
+}   
+.suji{
+    display: flex;
+    justify-content: end;
+
+
+}
+li{
+    display: inline;
+    padding: 20px;
+border:solid;
+    border-color: blue;
+    text-shadow: 2px 2px greenyellow;
+    border-radius: 25px;
+    
+}
